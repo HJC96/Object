@@ -1,6 +1,4 @@
 # 오브젝트
-<img width="330" alt="image" src="https://github.com/HJC96/Obejct/assets/87226129/c46075cb-f871-49b5-8be2-ca7a605b5f00">
-
 
 ## 스터디 목적
 임베디드 C를 주력으로 사용하던 저에게, C++을 이용하여 시스템을 유지보수할 기회가 생겼습니다. 이 기회를 통해, 단순히 새로운 언어를 습득하는 것이 아니라 객체지향의 핵심 원칙과 그것이 소프트웨어에 어떻게 영향을 미치는지 공부하고 싶어 스터디 하게 되었습니다.
@@ -29,3 +27,8 @@
 1. [Appendex A_계약에 의한 설계](https://github.com/HJC96/Obejct/blob/main/List/Appendex%20A_%EA%B3%84%EC%95%BD%EC%97%90%20%EC%9D%98%ED%95%9C%20%EC%84%A4%EA%B3%84.md)
 2. [Appendex B_타입 계층의 구현](https://github.com/HJC96/Obejct/blob/main/List/Appendex%20B_%ED%83%80%EC%9E%85%20%EA%B3%84%EC%B8%B5%EC%9D%98%20%EA%B5%AC%ED%98%84%20.md)
 3. [Appendex C_동적인 협력, 정적인 코드](https://github.com/HJC96/Obejct/blob/main/List/Appendex%20C_%EB%8F%99%EC%A0%81%ED%98%91%EB%A0%A5_%EC%A0%95%EC%A0%81%EC%BD%94%EB%93%9C.md)
+
+---
+
+## 출처
+조영호, 『오브젝트』를 읽으며 공부했습니다. 책의 문장이나 예제 코드를 옮기지 않고, 이해한 내용을 제 말과 직접 만든 예제로 정리했습니다. 예제는 설명을 위한 조각이라 그대로 실행되지 않는 것도 있습니다.
